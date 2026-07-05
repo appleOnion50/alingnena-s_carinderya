@@ -1,0 +1,78 @@
+Databases 
+
+Table: users
+Columns:
+id int AI PK 
+name varchar(255) 
+email varchar(255) 
+password varchar(255) 
+phone_number varchar(20) 
+role varchar(20) 
+account_status varchar(45) 
+created_at timestamp 
+updated_at timestamp
+
+Table: ulam
+Columns:
+id int AI PK 
+name varchar(45) 
+price_per_serving decimal(10,2) 
+is_available tinyint 
+updated_at timestamp
+
+Table: handaan
+Columns:
+id int AI PK 
+name varchar(45) 
+price_per_tray decimal(10,2)
+
+Table: addons
+Columns:
+id int PK 
+name varchar(45) 
+price decimal(10,2)
+
+Table: orders
+Columns:
+id int AI PK 
+user_id int 
+status varchar(255) 
+total_price decimal(20,2) 
+queue_position int 
+created_at timestamp 
+
+Table: order_items
+Columns:
+id int AI PK 
+order_id int 
+ulam_id int 
+servings int 
+price_per_serving decimal(20,2) 
+subtotal decimal(20,2)
+
+Table: order_addons
+Columns:
+id int PK 
+order_items_id int 
+addons_id int 
+quantity int 
+subtotal decimal(20,2)
+
+Table: reservations
+Columns:
+id int AI PK 
+user_id int 
+delivery_location text 
+delivery_date date 
+status varchar(255) 
+total_price decimal(20,2) 
+created_at timestamp
+
+Table: reservation_items
+Columns:
+id int AI PK 
+reservation_id int 
+handaan_id int 
+servings int 
+price_per_tray decimal(20,2) 
+subtotal decimal(20,2)

@@ -1,3 +1,14 @@
-<div>
-    <!-- Live as if you were to die tomorrow. Learn as if you were to live forever. - Mahatma Gandhi -->
-</div>
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <style>
+            * {
+                font-family:Arial, sans-serif;
+            }
+        </style>
+    </head>
+
+    <body>
+
+    </body>
+</html>
